@@ -1,0 +1,983 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>neo</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260510210519W5F6L7</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260510210519TH6XX3</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>VISITA GUIADA POR NUESTRA LOCALIDAD</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>TEXTOS EXPOSITIVOS</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>SONIA GM</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Esta tarea está destinada al alumnado de 4º de la ESO en la materia de Lengua Castellana y Literatura., aunque puede ser llevada a cabo en niveles inferiores con las modificaciones oportunas.
+</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>neo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778436041408</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mp02wbdq-1exrgr2b1</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>GUÍA DIDÁCTICA</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp02wbdq-1exrgr2b1</odePageId>
+      <odeBlockId>block-1778408051704-owajw4xsz</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>book</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp02wbdq-1exrgr2b1</odePageId>
+          <odeBlockId>block-1778408051704-owajw4xsz</odeBlockId>
+          <odeIdeviceId>idevice-1778408051701-czcvxaw4g</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <ul>
+<li style="text-align: justify;"><strong>Destinatario</strong>: Alumnado de 4º de la ESO en la materia de Lengua Castellana y Literatura. No obstante, puede realizar con alumnado de un nivel inferior con las modificaciones oportunas.</li>
+<li style="text-align: justify;"><strong>Tarea</strong>: Elaboración, en grupos de 4 alumnos/as y mediante la aplicación <em>Canva</em>, de una visita guiada por su localidad, sobre el tema que se les haya asignado a cada uno (monumentos, lugares de interés, personajes ilustres, gastronomías y fiestas populares). Posteriormente, cada alumno/a, de manera individual y a modo de <em>influencer</em>, deberá elegir entre publicar en <em>Padlet</em> una foto del lugar, monumento, personaje, comida o fiesta popular de la localidad, acompañada de una pequeña redacción; publicar en <em>Flip </em>un vídeo promocionando el lugar, monumento, etc.; o realizar un podcast sobre alguno de los temas anteriores utilizando <em>Audacity</em>.</li>
+<li style="text-align: justify;"><strong>Justificación</strong>: Con esta tarea el alumnado conocerá las características de un texto expositivo y será capaz de elaborarlo. Además, desarrollará la competencia digital, fomentará la creatividad y trabajará los procesos cognitivos como la comprensión, el análisis o la síntesis. Finalmente, aprenderá sobre el uso responsable de las redes sociales.</li>
+</ul>
+<table width="931" style="width: 709px;">
+<tbody>
+<tr style="background-color: #2dc26b;">
+<td width="275" style="width: 130.188px;">
+<p><strong>TAREA </strong></p>
+</td>
+<td width="169" style="width: 176.734px;">
+<p><strong>CRITERIO DE EVALUACIÓN</strong></p>
+</td>
+<td width="159" style="width: 144.078px;">
+<p><strong>AGRUPAMIENTO</strong></p>
+</td>
+<td width="124" style="width: 126.141px;">
+<p><strong>TIEMPO APROXIMADO</strong></p>
+</td>
+<td width="204" style="width: 130.969px;">
+<p><strong>HERRAMIENTA QUE SE LE SUGERIRÁ AL ALUMNADO</strong></p>
+</td>
+</tr>
+<tr style="background-color: #fbeeb8;">
+<td width="275" style="width: 130.188px;">
+<p>Buscar información sobre los monumentos, lugares de interés, gastronomía, fiestas y personajes ilustres de la localidad.</p>
+</td>
+<td width="169" style="width: 176.734px;">
+<p><strong>6.1.</strong> Localizar, seleccionar y contrastar información de manera autónoma procedente de diferentes fuentes, calibrando su fiabilidad y pertinencia en función de los objetivos de lectura; organizarla e integrarla en esquemas propios, y reelaborarla y comunicarla de manera creativa, adoptando un punto de vista crítico respetando los principios de propiedad intelectual.</p>
+</td>
+<td width="159" style="width: 144.078px;">
+<p>Grupal: 4 alumnos/as</p>
+</td>
+<td width="124" style="width: 126.141px;">
+<p>2 sesiones</p>
+</td>
+<td width="204" style="width: 130.969px;">
+<p>Plataformas digitales de Investigación de Patrimonio: Hispania Nostra, Hispana, Europeana, Biblioteca Virtual de Prensa Histórica, Guías Gastroturísticas de ciudades patrimonio, <em>Google Maps.</em></p>
+</td>
+</tr>
+<tr style="background-color: #c2e0f4;">
+<td width="275" style="width: 130.188px;">
+<p>Redactar en grupos de 4 un borrador de texto expositivo (folleto o guía turística) sobre el tema que se le haya asignado a cada grupo.</p>
+</td>
+<td width="169" style="width: 176.734px;">
+<p><strong>4.1.</strong> Comprender e interpretar el sentido global, la estructura, la información más relevante y la intención del emisor de textos escritos y multimodales, de cierta complejidad que respondan a diferentes propósitos de lectura, realizando las inferencias necesarias y con diferentes propósitos de lectura que permitan reconstruir la relación entre sus partes, formular hipótesis acerca de la intención comunicativa que subyace a dichos textos, y reflexionar con sentido crítico sobre su forma y contenido.</p>
+<p><strong>5.1. </strong>Planificar la redacción de textos escritos y multimodales de cierta extensión y cierto grado de complejidad atendiendo a la situación comunicativa, destinatario, propósito y canal, enfatizando los usos de la escritura para la toma de apuntes, esquemas, mapas conceptuales o resúmenes, y en la elaboración de textos de carácter académico; redactar borradores y revisarlos con ayuda del diálogo entre iguales e instrumentos de consulta, y presentar un texto final coherente, cohesionado y con el registro adecuado.</p>
+</td>
+<td width="159" style="width: 144.078px;">
+<p>Grupal: 4 alumnos/as</p>
+</td>
+<td width="124" style="width: 126.141px;">
+<p>2 sesiones</p>
+</td>
+<td width="204" style="width: 130.969px;">
+<p><em>Google Docs</em></p>
+</td>
+</tr>
+<tr style="background-color: #ced4d9;">
+<td width="275" style="width: 130.188px;">
+<p>Partiendo del borrador anterior, elaboración grupal en <em>Canva de un </em>folleto digital, presentación interactiva o guía visual.</p>
+</td>
+<td width="169" style="width: 176.734px;">
+<p><strong>5.2.</strong> Incorporar procedimientos para enriquecer los textos atendiendo a aspectos discursivos, lingüísticos y de estilo, con precisión léxica y corrección ortográfica y gramatical, así como la coherencia, la cohesión y la adecuación.</p>
+<p><strong> 6.2. </strong>Elaborar trabajos de investigación de manera autónoma en diferentes soportes sobre diversos temas de interés académico, personal o social a partir  de la información seleccionada.</p>
+<p> <strong>3.2.</strong> Participar de manera activa y adecuada en interacciones orales informales, en el trabajo en equipo y en situaciones orales formales relacionadas con diferentes contextos de carácter dialogado, con actitudes de escucha activa, de respeto hacia el interlocutor y estrategias de cooperación conversacional y cortesía lingüística. </p>
+</td>
+<td width="159" style="width: 144.078px;">
+<p>Grupal: 4 alumnos/as</p>
+</td>
+<td width="124" style="width: 126.141px;">
+<p>2 sesiones</p>
+</td>
+<td width="204" style="width: 130.969px;">
+<p><em>CANVA</em></p>
+</td>
+</tr>
+<tr style="background-color: #bfedd2;">
+<td width="275" style="width: 130.188px;">
+<p>Publicación en <em>Padlet</em> de todos los trabajos grupales..</p>
+</td>
+<td width="169" style="width: 176.734px;">
+<p><strong>6.3</strong>. Adoptar hábitos de uso crítico, seguro, sostenible y saludable de las tecnologías digitales en relación con la búsqueda y la comunicación de la información.</p>
+</td>
+<td width="159" style="width: 144.078px;">
+<p>Grupal: 4 alumnos</p>
+</td>
+<td width="124" style="width: 126.141px;">
+<p>1 sesión</p>
+</td>
+<td width="204" style="width: 130.969px;">
+<p><em>PADLET</em></p>
+</td>
+</tr>
+<tr style="background-color: #eccafa;">
+<td width="275" style="width: 130.188px;">
+<p>Posteriormente, cada alumno/a, de manera individual y a modo de <em>influencer</em>, deberá elegir entre publicar en<em> Padlet </em>una foto del lugar, monumento o personaje de la localidad que le haya tocado, acompañada de una pequeña redacción; publicar en <em>Flip </em>un vídeo promocionando el lugar, monumento, etc.; o realizar un <em>podcast</em> sobre el mismo utilizando <em>Audacity</em>.</p>
+</td>
+<td width="169" style="width: 176.734px;">
+<p><strong>6.3.</strong> Adoptar hábitos de uso crítico, seguro, sostenible y saludable de las tecnologías digitales en relación con la búsqueda y la comunicación de la información.</p>
+<p> </p>
+</td>
+<td width="159" style="width: 144.078px;">
+<p>Individual</p>
+</td>
+<td width="124" style="width: 126.141px;">
+<p>1 sesión</p>
+</td>
+<td width="204" style="width: 130.969px;">
+<p><em>PADLET, FLIP O AUDACITY</em></p>
+</td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778408051701-czcvxaw4g","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul>\n<li style=\"text-align: justify;\"><strong>Destinatario</strong>: Alumnado de 4º de la ESO en la materia de Lengua Castellana y Literatura. No obstante, puede realizar con alumnado de un nivel inferior con las modificaciones oportunas.</li>\n<li style=\"text-align: justify;\"><strong>Tarea</strong>: Elaboración, en grupos de 4 alumnos/as y mediante la aplicación <em>Canva</em>, de una visita guiada por su localidad, sobre el tema que se les haya asignado a cada uno (monumentos, lugares de interés, personajes ilustres, gastronomías y fiestas populares). Posteriormente, cada alumno/a, de manera individual y a modo de <em>influencer</em>, deberá elegir entre publicar en <em>Padlet</em> una foto del lugar, monumento, personaje, comida o fiesta popular de la localidad, acompañada de una pequeña redacción; publicar en <em>Flip </em>un vídeo promocionando el lugar, monumento, etc.; o realizar un podcast sobre alguno de los temas anteriores utilizando <em>Audacity</em>.</li>\n<li style=\"text-align: justify;\"><strong>Justificación</strong>: Con esta tarea el alumnado conocerá las características de un texto expositivo y será capaz de elaborarlo. Además, desarrollará la competencia digital, fomentará la creatividad y trabajará los procesos cognitivos como la comprensión, el análisis o la síntesis. Finalmente, aprenderá sobre el uso responsable de las redes sociales.</li>\n</ul>\n<table width=\"931\" style=\"width: 709px;\">\n<tbody>\n<tr style=\"background-color: #2dc26b;\">\n<td width=\"275\" style=\"width: 130.188px;\">\n<p><strong>TAREA </strong></p>\n</td>\n<td width=\"169\" style=\"width: 176.734px;\">\n<p><strong>CRITERIO DE EVALUACIÓN</strong></p>\n</td>\n<td width=\"159\" style=\"width: 144.078px;\">\n<p><strong>AGRUPAMIENTO</strong></p>\n</td>\n<td width=\"124\" style=\"width: 126.141px;\">\n<p><strong>TIEMPO APROXIMADO</strong></p>\n</td>\n<td width=\"204\" style=\"width: 130.969px;\">\n<p><strong>HERRAMIENTA QUE SE LE SUGERIRÁ AL ALUMNADO</strong></p>\n</td>\n</tr>\n<tr style=\"background-color: #fbeeb8;\">\n<td width=\"275\" style=\"width: 130.188px;\">\n<p>Buscar información sobre los monumentos, lugares de interés, gastronomía, fiestas y personajes ilustres de la localidad.</p>\n</td>\n<td width=\"169\" style=\"width: 176.734px;\">\n<p><strong>6.1.</strong> Localizar, seleccionar y contrastar información de manera autónoma procedente de diferentes fuentes, calibrando su fiabilidad y pertinencia en función de los objetivos de lectura; organizarla e integrarla en esquemas propios, y reelaborarla y comunicarla de manera creativa, adoptando un punto de vista crítico respetando los principios de propiedad intelectual.</p>\n</td>\n<td width=\"159\" style=\"width: 144.078px;\">\n<p>Grupal: 4 alumnos/as</p>\n</td>\n<td width=\"124\" style=\"width: 126.141px;\">\n<p>2 sesiones</p>\n</td>\n<td width=\"204\" style=\"width: 130.969px;\">\n<p>Plataformas digitales de Investigación de Patrimonio: Hispania Nostra, Hispana, Europeana, Biblioteca Virtual de Prensa Histórica, Guías Gastroturísticas de ciudades patrimonio, <em>Google Maps.</em></p>\n</td>\n</tr>\n<tr style=\"background-color: #c2e0f4;\">\n<td width=\"275\" style=\"width: 130.188px;\">\n<p>Redactar en grupos de 4 un borrador de texto expositivo (folleto o guía turística) sobre el tema que se le haya asignado a cada grupo.</p>\n</td>\n<td width=\"169\" style=\"width: 176.734px;\">\n<p><strong>4.1.</strong> Comprender e interpretar el sentido global, la estructura, la información más relevante y la intención del emisor de textos escritos y multimodales, de cierta complejidad que respondan a diferentes propósitos de lectura, realizando las inferencias necesarias y con diferentes propósitos de lectura que permitan reconstruir la relación entre sus partes, formular hipótesis acerca de la intención comunicativa que subyace a dichos textos, y reflexionar con sentido crítico sobre su forma y contenido.</p>\n<p><strong>5.1. </strong>Planificar la redacción de textos escritos y multimodales de cierta extensión y cierto grado de complejidad atendiendo a la situación comunicativa, destinatario, propósito y canal, enfatizando los usos de la escritura para la toma de apuntes, esquemas, mapas conceptuales o resúmenes, y en la elaboración de textos de carácter académico; redactar borradores y revisarlos con ayuda del diálogo entre iguales e instrumentos de consulta, y presentar un texto final coherente, cohesionado y con el registro adecuado.</p>\n</td>\n<td width=\"159\" style=\"width: 144.078px;\">\n<p>Grupal: 4 alumnos/as</p>\n</td>\n<td width=\"124\" style=\"width: 126.141px;\">\n<p>2 sesiones</p>\n</td>\n<td width=\"204\" style=\"width: 130.969px;\">\n<p><em>Google Docs</em></p>\n</td>\n</tr>\n<tr style=\"background-color: #ced4d9;\">\n<td width=\"275\" style=\"width: 130.188px;\">\n<p>Partiendo del borrador anterior, elaboración grupal en <em>Canva de un </em>folleto digital, presentación interactiva o guía visual.</p>\n</td>\n<td width=\"169\" style=\"width: 176.734px;\">\n<p><strong>5.2.</strong> Incorporar procedimientos para enriquecer los textos atendiendo a aspectos discursivos, lingüísticos y de estilo, con precisión léxica y corrección ortográfica y gramatical, así como la coherencia, la cohesión y la adecuación.</p>\n<p><strong> 6.2. </strong>Elaborar trabajos de investigación de manera autónoma en diferentes soportes sobre diversos temas de interés académico, personal o social a partir  de la información seleccionada.</p>\n<p> <strong>3.2.</strong> Participar de manera activa y adecuada en interacciones orales informales, en el trabajo en equipo y en situaciones orales formales relacionadas con diferentes contextos de carácter dialogado, con actitudes de escucha activa, de respeto hacia el interlocutor y estrategias de cooperación conversacional y cortesía lingüística. </p>\n</td>\n<td width=\"159\" style=\"width: 144.078px;\">\n<p>Grupal: 4 alumnos/as</p>\n</td>\n<td width=\"124\" style=\"width: 126.141px;\">\n<p>2 sesiones</p>\n</td>\n<td width=\"204\" style=\"width: 130.969px;\">\n<p><em>CANVA</em></p>\n</td>\n</tr>\n<tr style=\"background-color: #bfedd2;\">\n<td width=\"275\" style=\"width: 130.188px;\">\n<p>Publicación en <em>Padlet</em> de todos los trabajos grupales..</p>\n</td>\n<td width=\"169\" style=\"width: 176.734px;\">\n<p><strong>6.3</strong>. Adoptar hábitos de uso crítico, seguro, sostenible y saludable de las tecnologías digitales en relación con la búsqueda y la comunicación de la información.</p>\n</td>\n<td width=\"159\" style=\"width: 144.078px;\">\n<p>Grupal: 4 alumnos</p>\n</td>\n<td width=\"124\" style=\"width: 126.141px;\">\n<p>1 sesión</p>\n</td>\n<td width=\"204\" style=\"width: 130.969px;\">\n<p><em>PADLET</em></p>\n</td>\n</tr>\n<tr style=\"background-color: #eccafa;\">\n<td width=\"275\" style=\"width: 130.188px;\">\n<p>Posteriormente, cada alumno/a, de manera individual y a modo de <em>influencer</em>, deberá elegir entre publicar en<em> Padlet </em>una foto del lugar, monumento o personaje de la localidad que le haya tocado, acompañada de una pequeña redacción; publicar en <em>Flip </em>un vídeo promocionando el lugar, monumento, etc.; o realizar un <em>podcast</em> sobre el mismo utilizando <em>Audacity</em>.</p>\n</td>\n<td width=\"169\" style=\"width: 176.734px;\">\n<p><strong>6.3.</strong> Adoptar hábitos de uso crítico, seguro, sostenible y saludable de las tecnologías digitales en relación con la búsqueda y la comunicación de la información.</p>\n<p> </p>\n</td>\n<td width=\"159\" style=\"width: 144.078px;\">\n<p>Individual</p>\n</td>\n<td width=\"124\" style=\"width: 126.141px;\">\n<p>1 sesión</p>\n</td>\n<td width=\"204\" style=\"width: 130.969px;\">\n<p><em>PADLET, FLIP O AUDACITY</em></p>\n</td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp02wbdu-4xg4hp6n5</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PROTECCIÓN DATOS PERSONALES Y DERECHOS DIGITALES DEL ALUMNADO</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PROTECCIÓN DATOS PERSONALES Y DERECHOS DIGITALES DEL ALUMNADO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PROTECCIÓN DATOS PERSONALES Y DERECHOS DIGITALES</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>PROTECCIÓN DATOS PERSONALES Y DERECHOS DIGITALES DEL ALUMNADO</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp02wbdu-4xg4hp6n5</odePageId>
+      <odeBlockId>block-1778425176383-d5a0kshbs</odeBlockId>
+      <blockName>Protégete en Internet</blockName>
+      <iconName>file</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp02wbdu-4xg4hp6n5</odePageId>
+          <odeBlockId>block-1778425176383-d5a0kshbs</odeBlockId>
+          <odeIdeviceId>idevice-1778425176382-mtltveuo4</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778425176382-mtltveuo4" title="" href="{{context_path}}/content/resources/LICENCIAS DIGITALES.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/LICENCIAS DIGITALES.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778425176382-mtltveuo4","img_0":{"img":"{{context_path}}/content/resources/LICENCIAS DIGITALES.jpg","thumbnail":"{{context_path}}/content/resources/LICENCIAS DIGITALES.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778436634620-0afcttqy7</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>DESCRIPCIÓN DEL PRODUCTO FINAL</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>DESCRIPCIÓN DEL PRODUCTO FINAL</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778436634620-0afcttqy7</odePageId>
+      <odeBlockId>block-1778436647462-gk41vmz2i</odeBlockId>
+      <blockName>A continuación se detalla el producto final grupal e individual que se debe realizar</blockName>
+      <iconName>book</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778436634620-0afcttqy7</odePageId>
+          <odeBlockId>block-1778436647462-gk41vmz2i</odeBlockId>
+          <odeIdeviceId>idevice-1778436647458-chugbw6qf</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">   La tarea que llevará a cabo el alumnado de 4º de ESO en la materia de Lengua Castellana y Literatura dará como resultado un producto final grupal y un producto final individual. </p>
+<p style="text-align: justify;">   En primer lugar, el alumnado realizará una visita guiada por su localidad a través de la creación de un texto expositivo. Este será elaborado, en grupos de 4 alumnos/as, con la aplicación <em>Canva </em>y sobre el tema que se les haya asignado a cada grupo (monumentos, lugares de interés, personajes ilustres, gastronomía y fiestas populares). Posteriormente, cada alumno/a, de manera individual y a modo de <em>influencer</em>, deberá elegir entre publicar en <em>Padlet</em> una foto del lugar, monumento, personaje, gastronomía p fiesta popular de la localidad que le haya tocado, acompañada de una pequeña redacción; publicar en<em> Flip</em> un vídeo promocionando el lugar, monumento, etc.; o realizar un podcast sobre el mismo utilizando <em>Audacity</em>.</p>
+<p style="text-align: justify;">    <strong>Para crear en grupos</strong> el texto expositivo de la visita guiada (folleto digital, presentación interactiva o guía visual) se ha elegido <strong><em>Canva</em></strong>, pues permite integrar texto, imágenes, elementos gráficos y enlaces externos (códigos QR para la visita real) en un solo documento. Además, se puede trabajar de manera colaborativa en tiempo real y se accede desde cualquier navegador del centro. Teniendo en cuenta que el alumnado es de 15-16 años (4º ESO), la aplicación les resultará intuitiva y podrán obtener resultados profesionales sin ser expertos en diseño.</p>
+<p style="text-align: justify;">   <strong> En cuanto a los productos individuales,</strong> al plantear un producto final individual abierto donde el alumnado puede elegir la aplicación según sus intereses (<em>Padlet</em>, <em>Flip</em> o <em>Audacity</em>), se cumple con las pautas DUA:</p>
+<p style="text-align: justify;">- <strong><em>Padlet</em></strong> permite crear un muro donde cada alumno "postea" su imagen y su texto. Es visualmente muy parecido a un feed de Instagram, pero en un entorno controlado por el profesorado. No requiere que los/as alumnos/as tengan cuenta personal en una red social abierta y se puede hacer privado para la clase.</p>
+<p style="text-align: justify;">-<strong> <em>Flip</em> </strong>es la herramienta donde el alumnado sube sus vídeos educativos (máximo 10 minutos). Permite los debates y la interacción entre estos.</p>
+<p style="text-align: justify;">- <strong><em>Audacity</em> </strong>se trata de un software libre para la edición de audio. Su instalación es fácil en los equipos informáticos del centro y es ideal para alumnos más tímidos que prefieren no aparecer en cámara.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778436647458-chugbw6qf","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">   La tarea que llevará a cabo el alumnado de 4º de ESO en la materia de Lengua Castellana y Literatura dará como resultado un producto final grupal y un producto final individual. </p>\n<p style=\"text-align: justify;\">   En primer lugar, el alumnado realizará una visita guiada por su localidad a través de la creación de un texto expositivo. Este será elaborado, en grupos de 4 alumnos/as, con la aplicación <em>Canva </em>y sobre el tema que se les haya asignado a cada grupo (monumentos, lugares de interés, personajes ilustres, gastronomía y fiestas populares). Posteriormente, cada alumno/a, de manera individual y a modo de <em>influencer</em>, deberá elegir entre publicar en <em>Padlet</em> una foto del lugar, monumento, personaje, gastronomía p fiesta popular de la localidad que le haya tocado, acompañada de una pequeña redacción; publicar en<em> Flip</em> un vídeo promocionando el lugar, monumento, etc.; o realizar un podcast sobre el mismo utilizando <em>Audacity</em>.</p>\n<p style=\"text-align: justify;\">    <strong>Para crear en grupos</strong> el texto expositivo de la visita guiada (folleto digital, presentación interactiva o guía visual) se ha elegido <strong><em>Canva</em></strong>, pues permite integrar texto, imágenes, elementos gráficos y enlaces externos (códigos QR para la visita real) en un solo documento. Además, se puede trabajar de manera colaborativa en tiempo real y se accede desde cualquier navegador del centro. Teniendo en cuenta que el alumnado es de 15-16 años (4º ESO), la aplicación les resultará intuitiva y podrán obtener resultados profesionales sin ser expertos en diseño.</p>\n<p style=\"text-align: justify;\">   <strong> En cuanto a los productos individuales,</strong> al plantear un producto final individual abierto donde el alumnado puede elegir la aplicación según sus intereses (<em>Padlet</em>, <em>Flip</em> o <em>Audacity</em>), se cumple con las pautas DUA:</p>\n<p style=\"text-align: justify;\">- <strong><em>Padlet</em></strong> permite crear un muro donde cada alumno \"postea\" su imagen y su texto. Es visualmente muy parecido a un feed de Instagram, pero en un entorno controlado por el profesorado. No requiere que los/as alumnos/as tengan cuenta personal en una red social abierta y se puede hacer privado para la clase.</p>\n<p style=\"text-align: justify;\">-<strong> <em>Flip</em> </strong>es la herramienta donde el alumnado sube sus vídeos educativos (máximo 10 minutos). Permite los debates y la interacción entre estos.</p>\n<p style=\"text-align: justify;\">- <strong><em>Audacity</em> </strong>se trata de un software libre para la edición de audio. Su instalación es fácil en los equipos informáticos del centro y es ideal para alumnos más tímidos que prefieren no aparecer en cámara.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp02wbdw-1a78aov8i</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>HERRAMIENTAS DIGITALES</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>HERRAMIENTAS DIGITALES</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>HERRAMIENTAS DIGITALES</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp02wbdw-1a78aov8i</odePageId>
+      <odeBlockId>block-1778425376283-dvxioundg</odeBlockId>
+      <blockName>Estas son las herramientas digitales que tendréis que utilizar en cada una de las 9 sesiones:</blockName>
+      <iconName>arts</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp02wbdw-1a78aov8i</odePageId>
+          <odeBlockId>block-1778425376283-dvxioundg</odeBlockId>
+          <odeIdeviceId>idevice-1778425376280-6tvezrb59</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://padlet.com/sgarmor416/material-necesario-para-el-proyecto-de-la-visita-guiada-por--jgl71j8k6lrp3k2p" size="2" width="600" height="300" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mp02wbdw-1a78aov8i</odePageId>
+      <odeBlockId>block-1778434785800-snyl8t37c</odeBlockId>
+      <blockName>Otras herramientas de gestión diaria del docente</blockName>
+      <iconName>info</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp02wbdw-1a78aov8i</odePageId>
+          <odeBlockId>block-1778434785800-snyl8t37c</odeBlockId>
+          <odeIdeviceId>idevice-1778434785796-1r1235apt</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://www.symbaloo.com/shared/AAAAAf8YncwAA41-5EZJVA==" title="">https://www.symbaloo.com/shared/AAAAAf8YncwAA41-5EZJVA==</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778434785796-1r1235apt","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://www.symbaloo.com/shared/AAAAAf8YncwAA41-5EZJVA==\" title=\"\">https://www.symbaloo.com/shared/AAAAAf8YncwAA41-5EZJVA==</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp02wbdy-aexrz1oo9</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>ORGANIZACIÓN TEMPORAL</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ORGANIZACIÓN TEMPORAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ORGANIZACIÓN TEMPORAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp02wbdy-aexrz1oo9</odePageId>
+      <odeBlockId>block-1778425843206-2s98egepw</odeBlockId>
+      <blockName>En esta infografía encontrarás el tiempo que le dedicaremos a cada sesión, así como las herramientas que se utilizarán en cada una de ellas.</blockName>
+      <iconName>chrono</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp02wbdy-aexrz1oo9</odePageId>
+          <odeBlockId>block-1778425843206-2s98egepw</odeBlockId>
+          <odeIdeviceId>idevice-1778425843205-v9j1np4ae</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778425843205-v9j1np4ae" title="" href="{{context_path}}/content/resources/Línea temporal para la organización.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Línea temporal para la organización.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778425843205-v9j1np4ae","img_0":{"img":"{{context_path}}/content/resources/Línea temporal para la organización.jpg","thumbnail":"{{context_path}}/content/resources/Línea temporal para la organización.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp02wbdz-aemrtgbm6</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>INSTRUMENTOS DE EVALUACIÓN</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>INSTRUMENTOS DE EVALUACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>INSTRUMENTOS DE EVALUACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp02wbdz-aemrtgbm6</odePageId>
+      <odeBlockId>block-1778426232298-asqbkok90</odeBlockId>
+      <blockName>Mediante la siguiente rúbrica se evaluará el trabajo grupal en Canva, mientras que con la escala de valoración se evaluará el trabajo individual en Padlet, Flip o Audacity.</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp02wbdz-aemrtgbm6</odePageId>
+          <odeBlockId>block-1778426232298-asqbkok90</odeBlockId>
+          <odeIdeviceId>idevice-1778426232293-86wokp4rm</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778426232293-86wokp4rm" title="" href="{{context_path}}/content/resources/RÚBRICA TRABAJO TEXTO EXPOSITIVO EN CANVA_page-0001.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/RÚBRICA TRABAJO TEXTO EXPOSITIVO EN CANVA_page-0001.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div><div id="imageContainer_1" class="imageContainer"> <a idevice-id="idevice-1778426232293-86wokp4rm" title="" href="{{context_path}}/content/resources/ESCALA DE VALORACIÓN PUBLICACIÓN INDIVIDUAL_page-0001.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/ESCALA DE VALORACIÓN PUBLICACIÓN INDIVIDUAL_page-0001.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778426232293-86wokp4rm","img_0":{"img":"{{context_path}}/content/resources/RÚBRICA TRABAJO TEXTO EXPOSITIVO EN CANVA_page-0001.jpg","thumbnail":"{{context_path}}/content/resources/RÚBRICA TRABAJO TEXTO EXPOSITIVO EN CANVA_page-0001.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""},"img_1":{"img":"{{context_path}}/content/resources/ESCALA DE VALORACIÓN PUBLICACIÓN INDIVIDUAL_page-0001.jpg","thumbnail":"{{context_path}}/content/resources/ESCALA DE VALORACIÓN PUBLICACIÓN INDIVIDUAL_page-0001.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp02wbe0-eoj6pqo4g</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>CRÉDITOS</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CRÉDITOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CRÉDITOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp02wbe0-eoj6pqo4g</odePageId>
+      <odeBlockId>block-1778435163086-an6kzkzid</odeBlockId>
+      <blockName></blockName>
+      <iconName>guide</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp02wbe0-eoj6pqo4g</odePageId>
+          <odeBlockId>block-1778435163086-an6kzkzid</odeBlockId>
+          <odeIdeviceId>idevice-1778435163084-jbza6b9uy</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">AUTORÍA: Sonia GM</p>
+<p style="text-align: justify;">DESCRIPCIÓN: Tarea "Visita Guiada por nuestra localidad". Creación de textos expositivos digitales en 4º ESO en la materia de Lengua Castellana y Literatura.</p>
+<p style="text-align: justify;">LICENCIA DE USO: Creative Commons Atribución-Compartir Igual  </p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778435163084-jbza6b9uy","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">AUTORÍA: Sonia GM</p>\n<p style=\"text-align: justify;\">DESCRIPCIÓN: Tarea \"Visita Guiada por nuestra localidad\". Creación de textos expositivos digitales en 4º ESO en la materia de Lengua Castellana y Literatura.</p>\n<p style=\"text-align: justify;\">LICENCIA DE USO: Creative Commons Atribución-Compartir Igual  </p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mp02wbe0-eoj6pqo4g</odePageId>
+      <odeBlockId>block-1778436224930-pq3wkb7un</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName>download</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp02wbe0-eoj6pqo4g</odePageId>
+          <odeBlockId>block-1778436224930-pq3wkb7un</odeBlockId>
+          <odeIdeviceId>idevice-1778436224927-312hgh3q4</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">VISITA GUIADA POR NUESTRA LOCALIDAD</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">Esta tarea está destinada al alumnado de 4º de la ESO en la materia de Lengua Castellana y Literatura., aunque puede ser llevada a cabo en niveles inferiores con las modificaciones oportunas.
+</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">SONIA GM</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
